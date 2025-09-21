@@ -72,7 +72,7 @@ namespace Eval
 				g = s.Substring(i,1);
 				if(isinSl(ref g, ref lsintStr) ==true)
 				{
-					z[0]=g;
+					z[i]=g;
 					counter++;
 					
 				}
